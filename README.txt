@@ -1,5 +1,5 @@
 FIELDHAND MARKET
-Windows prototype for buying and relisting FFXIV materials on a private server
+Windows prototype for buying and relisting FFXIV materials 
 
 START HERE
 
